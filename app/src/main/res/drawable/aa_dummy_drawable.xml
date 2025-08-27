@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Dies ist eine leere Dummy-Datei.
+    Ihr einziger Zweck ist es, alphabetisch an erster Stelle im Ordner zu stehen,
+    um einen seltenen Build-Bug zu umgehen.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+</shape>

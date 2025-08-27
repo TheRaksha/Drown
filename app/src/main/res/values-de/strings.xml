@@ -1,0 +1,81 @@
+<resources>
+    <!-- Main Menu -->
+    <string name="main_title">Wähle ein Level</string>
+    <string name="level_1">Level 1</string>
+    <string name="level_2">Level 2</string>
+    <string name="level_3">Level 3</string>
+    <string name="level_4_infinite">Level ∞</string>
+    <string name="random_mode">Zufallsmodus</string>
+    <string name="language_switch_button">English</string>
+
+    <!-- Level Screen -->
+    <string name="level_title_prefix">Level</string>
+    <string name="random_mode_title">Zufallsmodus</string>
+    <string name="menu_button">Menü</string>
+    <string name="another_question_button">Neue Frage</string>
+    <string name="next_level_button">Nächstes Level</string>
+    <string name="no_questions_available">Keine Fragen für dieses Level verfügbar.</string>
+    <string name="share_button_desc">Frage teilen</string>
+    <string name="share_text_suffix">\n\n- Geteilt von Drown</string>
+
+    <!-- Level 1 Questions -->
+    <string-array name="level_1_questions">
+        <item>Was denkst du, ist das Erste, was Leute an dir bemerken?</item>
+        <item>Was ist etwas Einfaches, das dich zum Lächeln bringt?</item>
+        <item>Was hat dich das Leben in letzter Zeit gelehrt?</item>
+        <item>Was ist dein Lieblingskompliment, das du je bekommen hast?</item>
+        <item>Was war der Höhepunkt deines heutigen Tages?</item>
+        <item>Wovor haben dich deine Eltern gewarnt, was sich als wahr herausgestellt hat?</item>
+        <item>Welches Lied spielst du für dich allein, aber nie mit anderen Leuten?</item>
+        <item>Wie würdest du dich ehrlich als Person von 1-10 bewerten und warum?</item>
+        <item>Wann warst du das letzte Mal richtig aufgeregt? Worum ging es?</item>
+        <item>Wenn du dir selbst ein Kompliment machen könntest, was würdest du sagen?</item>
+        <item>Wer ist eine Person, die deine Stimmung hebt? Wie?</item>
+        <item>Wann fühlst du dich am friedlichsten?</item>
+    </string-array>
+
+    <!-- Level 2 Questions -->
+    <string-array name="level_2_questions">
+        <item>Wie geht es dir? Aber sei ehrlicher als sonst.</item>
+        <item>Welche Erinnerung möchtest du niemals loslassen?</item>
+        <item>Wann hast du das letzte Mal geweint und warum?</item>
+        <item>Wenn du jemanden zurückbringen könntest, wer wäre es? Warum diese Person?</item>
+        <item>An welche Verschwörungstheorie glaubst du?</item>
+        <item>Was ist für dich normal, was andere Leute seltsam finden?</item>
+        <item>Was denkst du, würde dein vergangenes Ich von dir jetzt halten?</item>
+        <item>Was glaubst du, verdienst du?</item>
+        <item>Was war dir in letzter Zeit zu peinlich, um es zuzugeben?</item>
+        <item>Wann hast du das letzte Mal dein Ego in den Weg kommen lassen?</item>
+        <item>Was ist deine größte Unsicherheit?</item>
+    </string-array>
+
+    <!-- Level 3 Questions -->
+    <string-array name="level_3_questions">
+        <item>Wofür brennst du wirklich, erzählst es aber niemandem?</item>
+        <item>Welchen Traum hast du aufgegeben, was aber immer noch schmerzt?</item>
+        <item>Was ist eine Sache, die du an der Gesellschaft ändern würdest?</item>
+        <item>Welche Chance wünschst du dir, ergriffen zu haben?</item>
+        <item>Was wünschst du dir, dass die Leute über dich wüssten?</item>
+        <item>Welche Entschuldigung konntest du nie aussprechen?</item>
+        <item>Was schuldest du dir selbst?</item>
+        <item>Beschreibe deinen tiefsten Moment im Leben. Wie hat er dir geholfen zu wachsen?</item>
+        <item>Gibt es einen Abschluss, den du nie haben konntest?</item>
+        <item>Was wünschst du dir, dass die Leute sehen könnten?</item>
+        <item>Wann fühlst du dich am meisten wie du selbst?</item>
+        <item>Mit welchem vergangenen Trauma hast du heute noch zu kämpfen?</item>
+    </string-array>
+
+    <!-- Level 4 Questions -->
+    <string-array name="level_4_questions">
+        <item>Beschreibe einen Moment, der dir geholfen hat, an die Liebe zu glauben.</item>
+        <item>Was kommt dir in den Sinn, wenn du das Wort \"friedlich\" hörst?</item>
+        <item>Welcher Vertrauensvorschuss hat sich kürzlich ausgezahlt?</item>
+        <item>Welche Erinnerung an einen kleinen Moment taucht immer wieder in deinem Kopf auf?</item>
+        <item>Was ist etwas, von dem nur du weißt, dass es dich innerlich glücklich macht?</item>
+        <item>An welche zufällige nette Geste erinnerst du dich noch?</item>
+        <item>Welcher Satz fühlt sich immer gut an zu hören?</item>
+        <item>Wenn jemand einen Blick in deinen Kopf werfen könnte, was würdest du hoffen, dass er findet?</item>
+        <item>Denk an eine Erinnerung, in der die Zeit nicht zu existieren schien. Erkläre die kleinen Details.</item>
+        <item>Wenn du jeden hier an nur eine Sache erinnern könntest, was wäre das?</item>
+    </string-array>
+</resources>

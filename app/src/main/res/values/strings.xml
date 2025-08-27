@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name" translatable="false">Drown</string>
+
+    <!-- Main Menu -->
+    <string name="main_title">Choose a Level</string>
+    <string name="level_1">Level 1</string>
+    <string name="level_2">Level 2</string>
+    <string name="level_3">Level 3</string>
+    <string name="level_4_infinite">Level ∞</string>
+    <string name="random_mode">Random Mode</string>
+    <string name="language_switch_button">Deutsch</string>
+
+    <!-- Level Screen -->
+    <string name="level_title_prefix">Level</string>
+    <string name="random_mode_title">Random Mode</string>
+    <string name="menu_button">Menu</string>
+    <string name="another_question_button">New Question</string>
+    <string name="next_level_button">Next Level</string>
+    <string name="no_questions_available">No questions available for this level.</string>
+    <string name="share_button_desc">Share Question</string>
+    <string name="share_text_suffix">\n\n- Shared from Drown</string>
+
+    <!-- Level 1 Questions -->
+    <string-array name="level_1_questions">
+        <item>What is the first thing you think people notice about you?</item>
+        <item>What is something simple that makes you smile</item>
+        <item>What has life taught you recently?</item>
+        <item>What is your favorite compliment someone has given you?</item>
+        <item>What has been the highlight of your day?</item>
+        <item>What\'s something your parents warned you about that ended up true?</item>
+        <item>What\'s a song you play by yourself, but never with other people?</item>
+        <item>What would you honestly rate yourself as a person 1–10 and why?</item>
+        <item>When was the last time you were really excited? What was it about?</item>
+        <item>If you could compliment yourself, what would you say?</item>
+        <item>Who is a person that uplifts your spirit? How?</item>
+        <item>When do you feel most at peace?</item>
+    </string-array>
+
+    <!-- Level 2 Questions -->
+    <string-array name="level_2_questions">
+        <item>How are you? But be more transparent than usual.</item>
+        <item>What\'s a memory you never want to let go of?</item>
+        <item>When is the last time you cried and why?</item>
+        <item>If you could bring someone back who would it be? Why them?</item>
+        <item>What\'s a conspiracy theory you believe in?</item>
+        <item>What\'s something normal to you that other people find weird?</item>
+        <item>What do you think your past self would think of you now?</item>
+        <item>What do you feel you deserve?</item>
+        <item>What have you been feeling too embarrassed to admit?</item>
+        <item>When was the last time you let your ego get in the way?</item>
+        <item>What is your biggest insecurity?</item>
+    </string-array>
+
+    <!-- Level 3 Questions -->
+    <string-array name="level_3_questions">
+        <item>What is something you are really passionate about but don\'t tell anyone?</item>
+        <item>What is a dream you let go of, but it hurts?</item>
+        <item>What is one thing you would change about society?</item>
+        <item>What\'s a chance you wish you took?</item>
+        <item>What do you wish people knew about you?</item>
+        <item>What\'s an apology you never got to give?</item>
+        <item>What do you owe yourself?</item>
+        <item>Describe your lowest moment in life. How did it help you grow?</item>
+        <item>Is there a closure you never got to have?</item>
+        <item>What do you wish people could see?</item>
+        <item>When do you feel most like you?</item>
+        <item>What past trauma do you still deal with today?</item>
+    </string-array>
+
+    <!-- Level 4 Questions -->
+    <string-array name="level_4_questions">
+        <item>Describe a moment that helped you believe in love.</item>
+        <item>What comes to mind when you hear the word \"peaceful\"?</item>
+        <item>What is a recent leap if faith that worked out?</item>
+        <item>What is a memory from a small moment that still pops up in your head?</item>
+        <item>What is something only you know makes you happy on the inside?</item>
+        <item>What random act of kindness do you still remember?</item>
+        <item>What is a phrase that always feels good to hear?</item>
+        <item>If someone could have a peek into your mind, what would you hope they find?</item>
+        <item>Think of a memory when time didn\'t seem to exist. Explain the little details.</item>
+        <item>If you could remind everyone here of just one thing, what would it be?</item>
+    </string-array>
+</resources>
